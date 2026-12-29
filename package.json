@@ -2,10 +2,10 @@
   "dependencies": {
     "clsx": "^2.1.1",
     "eslint": "^9.39.3",
-    "fire-keeper": "^0.0.236",
+    "fire-keeper": "^0.0.242",
     "radash": "^12.1.1",
     "ts-morph": "^27.0.2",
-    "tsx": "^4.21.0"
+    "tsx": "^4.23.16"
   },
   "devDependencies": {
     "@types/node": "^25.3.0",

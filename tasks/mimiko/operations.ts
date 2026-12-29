@@ -60,12 +60,13 @@ export const promptAction = async (
   const defaultIndex = options.findIndex((opt) => opt.title.includes('(newer)'))
   options.push({ title: 'skip', value: 'skip' })
 
-  return prompt({
+  const action = await prompt({
     type: 'select',
     message: 'and you decide to...',
     list: options,
     default: defaultIndex,
   })
+  return action ?? 'skip'
 }
 
 /** 覆盖文件 */
